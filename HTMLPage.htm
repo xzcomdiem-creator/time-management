@@ -2,8 +2,9 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TimeFlow � Qu?n L? Th?i Gian</title>
+    <title>TimeFlow — Quản Lý Thời Gian</title>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -1304,22 +1305,22 @@
     <!-- HEADER -->
     <div class="header">
         <div class="header-logo">
-            <div class="logo-mark">?</div>
+            <div class="logo-mark">⏱</div>
             TimeFlow
         </div>
-        <div class="header-date" id="headerDate">--:-- | Th? --</div>
+        <div class="header-date" id="headerDate">--:-- | Thứ --</div>
         <div class="header-actions">
-            <button class="hbtn" onclick="openFocusTimer()" title="Pomodoro">??</button>
-            <button class="hbtn" onclick="openAdd()" title="Th�m task">?</button>
+            <button class="hbtn" onclick="openFocusTimer()" title="Pomodoro">🎯</button>
+            <button class="hbtn" onclick="openAdd()" title="Thêm task">＋</button>
         </div>
     </div>
 
     <!-- TABS -->
     <div class="tabs">
-        <button class="tab active" onclick="goTab(0)" id="tab0"><span class="tab-icon">??</span>H�m nay</button>
-        <button class="tab" onclick="goTab(1)" id="tab1"><span class="tab-icon">??</span>Th�ng</button>
-        <button class="tab" onclick="goTab(2)" id="tab2"><span class="tab-icon">??</span>N�m</button>
-        <button class="tab" onclick="goTab(3)" id="tab3"><span class="tab-icon">??</span>Th?ng k�</button>
+        <button class="tab active" onclick="goTab(0)" id="tab0"><span class="tab-icon">📋</span>Hôm nay</button>
+        <button class="tab" onclick="goTab(1)" id="tab1"><span class="tab-icon">📅</span>Tháng</button>
+        <button class="tab" onclick="goTab(2)" id="tab2"><span class="tab-icon">🗓</span>Năm</button>
+        <button class="tab" onclick="goTab(3)" id="tab3"><span class="tab-icon">📊</span>Thống kê</button>
     </div>
 
     <!-- SCREENS -->
@@ -1329,26 +1330,26 @@
         <div class="screen active" id="screen0">
             <div class="day-progress" id="dayProgress">
                 <div class="dp-header">
-                    <div class="dp-label">Ti?n �? h�m nay</div>
+                    <div class="dp-label">Tiến độ hôm nay</div>
                     <div class="dp-pct" id="dayPct">0%</div>
                 </div>
                 <div class="dp-bar"><div class="dp-fill" id="dayFill" style="width:0%"></div></div>
                 <div class="dp-time">
-                    <span id="dpTimeLeft">C?n l?i: 0 task</span>
-                    <span id="dpDone">Ho�n th�nh: 0</span>
+                    <span id="dpTimeLeft">Còn lại: 0 task</span>
+                    <span id="dpDone">Hoàn thành: 0</span>
                 </div>
             </div>
 
             <!-- Time blocks -->
             <div class="sec-head">
-                <div class="sec-title">L?ch theo gi?</div>
+                <div class="sec-title">Lịch theo giờ</div>
                 <div class="sec-count" id="timeBlockCount">0 task</div>
             </div>
             <div class="time-block-list" id="timeBlockList"></div>
 
             <!-- Task list -->
             <div class="sec-head" style="margin-top:20px">
-                <div class="sec-title">T?t c? task h�m nay</div>
+                <div class="sec-title">Tất cả task hôm nay</div>
                 <div class="sec-count" id="todayCount">0</div>
             </div>
             <div id="todayList"></div>
@@ -1359,9 +1360,9 @@
         <!-- MONTH -->
         <div class="screen" id="screen1">
             <div class="cal-nav">
-                <button class="cal-nav-btn" onclick="changeMonth(-1)">�</button>
-                <div class="cal-title" id="calTitle">Th�ng 1, 2025</div>
-                <button class="cal-nav-btn" onclick="changeMonth(1)">�</button>
+                <button class="cal-nav-btn" onclick="changeMonth(-1)">‹</button>
+                <div class="cal-title" id="calTitle">Tháng 1, 2025</div>
+                <button class="cal-nav-btn" onclick="changeMonth(1)">›</button>
             </div>
             <div class="cal-weekdays">
                 <div class="cal-wd">CN</div><div class="cal-wd">T2</div><div class="cal-wd">T3</div>
@@ -1371,8 +1372,8 @@
             <div class="cal-grid" id="calGrid"></div>
 
             <div class="cal-selected-tasks" id="calSelectedTasks">
-                <div class="cst-title" id="cstTitle">Ch?n ng�y �? xem</div>
-                <div id="cstList"><div class="empty-state"><div class="empty-icon">??</div><div class="empty-text">Nh?n v�o m?t ng�y</div></div></div>
+                <div class="cst-title" id="cstTitle">Chọn ngày để xem</div>
+                <div id="cstList"><div class="empty-state"><div class="empty-icon">??</div><div class="empty-text">Nhấn vào một ngày</div></div></div>
             </div>
             <div class="bottom-space"></div>
         </div>
@@ -1380,9 +1381,9 @@
         <!-- YEAR -->
         <div class="screen" id="screen2">
             <div class="cal-nav" style="margin-bottom:16px">
-                <button class="cal-nav-btn" onclick="changeYear(-1)">�</button>
+                <button class="cal-nav-btn" onclick="changeYear(-1)">‹</button>
                 <div class="cal-title" id="yearTitle">2025</div>
-                <button class="cal-nav-btn" onclick="changeYear(1)">�</button>
+                <button class="cal-nav-btn" onclick="changeYear(1)">›</button>
             </div>
             <div class="year-grid" id="yearGrid"></div>
             <div class="bottom-space"></div>
@@ -1391,17 +1392,17 @@
         <!-- STATS -->
         <div class="screen" id="screen3">
             <div class="stats-grid">
-                <div class="stat-card"><div class="stat-val accent" id="statTotal">0</div><div class="stat-lbl">T?ng task</div></div>
-                <div class="stat-card"><div class="stat-val green" id="statDone">0</div><div class="stat-lbl">Ho�n th�nh</div></div>
-                <div class="stat-card"><div class="stat-val red" id="statPending">0</div><div class="stat-lbl">Ch�a xong</div></div>
-                <div class="stat-card"><div class="stat-val purple" id="statRate">0%</div><div class="stat-lbl">T? l? ho�n th�nh</div></div>
+                <div class="stat-card"><div class="stat-val accent" id="statTotal">0</div><div class="stat-lbl">Tổng task</div></div>
+                <div class="stat-card"><div class="stat-val green" id="statDone">0</div><div class="stat-lbl">Hoàn thành</div></div>
+                <div class="stat-card"><div class="stat-val red" id="statPending">0</div><div class="stat-lbl">Chýa xong</div></div>
+                <div class="stat-card"><div class="stat-val purple" id="statRate">0%</div><div class="stat-lbl">Tỉ lệ hoàn thành</div></div>
             </div>
             <div class="weekly-chart">
-                <div class="wc-title">7 ng�y g?n nh?t</div>
+                <div class="wc-title">7 ngày gần nhất</div>
                 <div class="wc-bars" id="weeklyBars"></div>
             </div>
             <div class="cat-breakdown">
-                <div class="wc-title" style="margin-bottom:12px">Theo danh m?c</div>
+                <div class="wc-title" style="margin-bottom:12px">Theo danh mục</div>
                 <div id="catBreakdown"></div>
             </div>
             <div class="bottom-space"></div>
@@ -1409,77 +1410,77 @@
 
     </div><!-- /screens -->
     <!-- FAB -->
-    <button class="fab" onclick="openAdd()">?</button>
+    <button class="fab" onclick="openAdd()">＋</button>
 
     <!-- ADD TASK OVERLAY -->
     <div class="overlay" id="ovAdd" onclick="if(event.target===this)closeOverlay('ovAdd')">
         <div class="sheet">
             <div class="sheet-handle"></div>
-            <div class="sheet-title">Th�m task m?i</div>
+            <div class="sheet-title">Thêm task mới</div>
 
             <div class="form-group">
-                <label class="form-label">Ti�u �? *</label>
-                <input class="form-input" id="fTitle" placeholder="T�n c�ng vi?c..." type="text">
+                <label class="form-label">Tiêu đề *</label>
+                <input class="form-input" id="fTitle" placeholder="Tên công việc..." type="text">
             </div>
 
             <div class="form-group">
-                <label class="form-label">Ghi ch�</label>
-                <textarea class="form-input form-textarea" id="fNote" placeholder="M� t? th�m..."></textarea>
+                <label class="form-label">Ghi chú</label>
+                <textarea class="form-input form-textarea" id="fNote" placeholder="Mô tả thêm..."></textarea>
             </div>
 
             <div class="form-row">
                 <div class="form-group">
-                    <label class="form-label">Ng�y</label>
+                    <label class="form-label">Ngày</label>
                     <input class="form-input" id="fDate" type="date">
                 </div>
                 <div class="form-group">
-                    <label class="form-label">Gi?</label>
+                    <label class="form-label">Giờ</label>
                     <input class="form-input" id="fTime" type="time">
                 </div>
             </div>
 
             <div class="form-row">
                 <div class="form-group">
-                    <label class="form-label">Th?i l�?ng (ph�t)</label>
+                    <label class="form-label">Thời lượng (phút)</label>
                     <input class="form-input" id="fDuration" type="number" min="5" step="5" placeholder="60">
                 </div>
                 <div class="form-group">
-                    <label class="form-label">H?n ch�t</label>
+                    <label class="form-label">Hạn chót</label>
                     <input class="form-input" id="fDeadline" type="date">
                 </div>
             </div>
 
             <div class="form-group">
-                <label class="form-label">Danh m?c</label>
+                <label class="form-label">Danh mục</label>
                 <div class="cat-select" id="catSelect">
-                    <div class="cat-opt sel-work" data-cat="work" onclick="pickCat(this)">?? C�ng vi?c</div>
-                    <div class="cat-opt" data-cat="personal" onclick="pickCat(this)">?? C� nh�n</div>
-                    <div class="cat-opt" data-cat="health" onclick="pickCat(this)">?? S?c kh?e</div>
-                    <div class="cat-opt" data-cat="study" onclick="pickCat(this)">?? H?c t?p</div>
-                    <div class="cat-opt" data-cat="other" onclick="pickCat(this)">? Kh�c</div>
+                    <div class="cat-opt sel-work" data-cat="work" onclick="pickCat(this)">💼 Công việc</div>
+                    <div class="cat-opt" data-cat="personal" onclick="pickCat(this)">🏠 Cá nhân</div>
+                    <div class="cat-opt" data-cat="health" onclick="pickCat(this)">💪 Sức khỏe</div>
+                    <div class="cat-opt" data-cat="study" onclick="pickCat(this)">📚 Học tập</div>
+                    <div class="cat-opt" data-cat="other" onclick="pickCat(this)">⭐ Khác</div>
                 </div>
             </div>
 
             <div class="form-group">
-                <label class="form-label">�u ti�n</label>
+                <label class="form-label">Ýu tiên</label>
                 <div class="pri-select" id="priSelect">
-                    <div class="pri-opt p-high" data-pri="high" onclick="pickPri(this)">?? Cao</div>
-                    <div class="pri-opt sel p-med" data-pri="med" onclick="pickPri(this)">?? V?a</div>
-                    <div class="pri-opt p-low" data-pri="low" onclick="pickPri(this)">?? Th?p</div>
+                    <div class="pri-opt p-high" data-pri="high" onclick="pickPri(this)">🔴 Cao</div>
+                    <div class="pri-opt sel p-med" data-pri="med" onclick="pickPri(this)">🟡 Vừa</div>
+                    <div class="pri-opt p-low" data-pri="low" onclick="pickPri(this)">🟢 Thấp</div>
                 </div>
             </div>
 
             <div class="form-group">
-                <label class="form-label">L?p l?i</label>
+                <label class="form-label">Lặp lại</label>
                 <div class="recurring-row" id="recurringRow">
-                    <div class="rec-opt" data-rec="none" onclick="pickRec(this)">Kh�ng</div>
-                    <div class="rec-opt" data-rec="daily" onclick="pickRec(this)">H�ng ng�y</div>
-                    <div class="rec-opt" data-rec="weekly" onclick="pickRec(this)">H�ng tu?n</div>
-                    <div class="rec-opt" data-rec="monthly" onclick="pickRec(this)">H�ng th�ng</div>
+                    <div class="rec-opt" data-rec="none" onclick="pickRec(this)">Không</div>
+                    <div class="rec-opt" data-rec="daily" onclick="pickRec(this)">Hàng ngày</div>
+                    <div class="rec-opt" data-rec="weekly" onclick="pickRec(this)">Hàng tuần</div>
+                    <div class="rec-opt" data-rec="monthly" onclick="pickRec(this)">Hàng tháng</div>
                 </div>
             </div>
 
-            <button class="submit-btn" onclick="saveTask()">? L�u task</button>
+            <button class="submit-btn" onclick="saveTask()">? Lýu task</button>
         </div>
     </div>
 
@@ -1487,11 +1488,11 @@
     <div class="overlay" id="ovFocus" onclick="if(event.target===this)closeOverlay('ovFocus')">
         <div class="sheet">
             <div class="sheet-handle"></div>
-            <div class="sheet-title">?? Focus Timer</div>
+            <div class="sheet-title">🎯 Focus Timer</div>
 
             <div class="focus-task-display">
-                <div class="ftd-label">Task �ang l�m</div>
-                <div class="ftd-name" id="focusTaskName">Kh�ng c� task � ch?n t? danh s�ch</div>
+                <div class="ftd-label">Task ðang làm</div>
+                <div class="ftd-name" id="focusTaskName">Không có task — chọn từ danh sách</div>
             </div>
 
             <div class="focus-wrap">
@@ -1511,14 +1512,14 @@
                     <div class="focus-label" id="focusPhaseLabel">FOCUS</div>
                 </div>
                 <div class="focus-controls">
-                    <button class="focus-btn start" id="focusStartBtn" onclick="toggleFocus()">? B?t �?u</button>
-                    <button class="focus-btn stop" onclick="resetFocus()">? �?t l?i</button>
+                    <button class="focus-btn start" id="focusStartBtn" onclick="toggleFocus()">▶ Bắt đầu</button>
+                    <button class="focus-btn stop" onclick="resetFocus()">↺ Đặt lại</button>
                 </div>
                 <div class="focus-presets">
-                    <div class="focus-preset sel" data-min="25" onclick="setFocusPreset(this)">25 ph�t</div>
-                    <div class="focus-preset" data-min="50" onclick="setFocusPreset(this)">50 ph�t</div>
-                    <div class="focus-preset" data-min="90" onclick="setFocusPreset(this)">90 ph�t</div>
-                    <div class="focus-preset" data-min="15" onclick="setFocusPreset(this)">15 ph�t</div>
+                    <div class="focus-preset sel" data-min="25" onclick="setFocusPreset(this)">25 phút</div>
+                    <div class="focus-preset" data-min="50" onclick="setFocusPreset(this)">50 phút</div>
+                    <div class="focus-preset" data-min="90" onclick="setFocusPreset(this)">90 phút</div>
+                    <div class="focus-preset" data-min="15" onclick="setFocusPreset(this)">15 phút</div>
                 </div>
             </div>
         </div>
@@ -1538,18 +1539,18 @@
         if (!tasks.length) {
         const today = new Date().toISOString().split('T')[0];
         tasks = [
-        {id:1,title:'Ki?m tra email bu?i s�ng',note:'',date:today,time:'08:00',duration:30,deadline:'',cat:'work',pri:'high',rec:'none',done:false,ts:Date.now()},
-        {id:2,title:'T?p th? d?c',note:'Ch?y b? 30 ph�t',date:today,time:'07:00',duration:45,deadline:'',cat:'health',pri:'med',rec:'daily',done:true,ts:Date.now()},
-        {id:3,title:'�?c s�ch 30 ph�t',note:'',date:today,time:'21:00',duration:30,deadline:'',cat:'study',pri:'low',rec:'daily',done:false,ts:Date.now()},
-        {id:4,title:'H?p team d? �n',note:'Ph?ng h?p B2',date:today,time:'10:00',duration:60,deadline:'',cat:'work',pri:'high',rec:'none',done:false,ts:Date.now()},
-        {id:5,title:'N?u �n t?i',note:'',date:today,time:'18:00',duration:45,deadline:'',cat:'personal',pri:'med',rec:'daily',done:false,ts:Date.now()},
+        {id:1,title:'Kiểm tra email buổi sáng',note:'',date:today,time:'08:00',duration:30,deadline:'',cat:'work',pri:'high',rec:'none',done:false,ts:Date.now()},
+        {id:2,title:'Tập thể dục',note:'Chạy bộ 30 phút',date:today,time:'07:00',duration:45,deadline:'',cat:'health',pri:'med',rec:'daily',done:true,ts:Date.now()},
+        {id:3,title:'Đọc sách 30 phút',note:'',date:today,time:'21:00',duration:30,deadline:'',cat:'study',pri:'low',rec:'daily',done:false,ts:Date.now()},
+        {id:4,title:'Họp team dự án',note:'Phòng họp B2',date:today,time:'10:00',duration:60,deadline:'',cat:'work',pri:'high',rec:'none',done:false,ts:Date.now()},
+        {id:5,title:'Nấu ăn tối',note:'',date:today,time:'18:00',duration:45,deadline:'',cat:'personal',pri:'med',rec:'daily',done:false,ts:Date.now()},
         ];
         // Add some tasks for other days
         const d1 = new Date(); d1.setDate(d1.getDate()-1);
         const d2 = new Date(); d2.setDate(d2.getDate()+1);
         const d3 = new Date(); d3.setDate(d3.getDate()+2);
         [d1,d2,d3].forEach((d,i) => {
-        tasks.push({id:10+i,title:`Task ng�y ${d.getDate()}/${d.getMonth()+1}`,note:'',date:d.toISOString().split('T')[0],time:'09:00',duration:60,deadline:'',cat:['work','personal','study'][i],pri:'med',rec:'none',done:i===0,ts:Date.now()});
+        tasks.push({id:10+i,title:`Task ngày ${d.getDate()}/${d.getMonth()+1}`,note:'',date:d.toISOString().split('T')[0],time:'09:00',duration:60,deadline:'',cat:['work','personal','study'][i],pri:'med',rec:'none',done:i===0,ts:Date.now()});
         });
         save();
         }
@@ -1562,7 +1563,7 @@
         // ?? CLOCK ??
         function updateClock(){
         const now = new Date();
-        const days = ['Ch? Nh?t','Th? Hai','Th? Ba','Th? T�','Th? N�m','Th? S�u','Th? B?y'];
+        const days = ['Chủ Nhật','Thứ Hai','Thứ Ba','Th? Tý','Th? Nãm','Thứ Sáu','Thứ Bảy'];
         const hh = String(now.getHours()).padStart(2,'0');
         const mm = String(now.getMinutes()).padStart(2,'0');
         document.getElementById('headerDate').textContent = `${hh}:${mm} | ${days[now.getDay()]}`;
@@ -1588,8 +1589,8 @@
         const pct = today.length ? Math.round(done/today.length*100) : 0;
         document.getElementById('dayPct').textContent = pct+'%';
         document.getElementById('dayFill').style.width = pct+'%';
-        document.getElementById('dpDone').textContent = `Ho�n th�nh: ${done}`;
-        document.getElementById('dpTimeLeft').textContent = `C?n l?i: ${today.length-done} task`;
+        document.getElementById('dpDone').textContent = `Hoàn thành: ${done}`;
+        document.getElementById('dpTimeLeft').textContent = `Còn lại: ${today.length-done} task`;
         document.getElementById('todayCount').textContent = today.length;
 
         // Time blocks
@@ -1598,7 +1599,7 @@
         // Task list
         const list = document.getElementById('todayList');
         if (!today.length) {
-        list.innerHTML = '<div class="empty-state"><div class="empty-icon">?</div><div class="empty-text">Kh�ng c� task n�o h�m nay.<br>Nh?n + �? th�m task m?i!</div></div>';
+        list.innerHTML = '<div class="empty-state"><div class="empty-icon">?</div><div class="empty-text">Không có task nào hôm nay.<br>Nhấn + để thêm task mới!</div></div>';
         return;
         }
         list.innerHTML = '';
@@ -1632,8 +1633,8 @@
         <div class="tb-time-col"><div class="tb-hour">${hStr}</div></div>
         <div class="tb-content has-task ${isCur?'current-hour':''}" onclick="toggleDone(${t.id})">
         <div>
-        <div class="tb-task-name">${t.done?'? ':''}<span style="${t.done?'text-decoration:line-through;opacity:.5':''}">${t.title}</span></div>
-        <div class="tb-task-sub">${t.duration?t.duration+' ph�t':''} � ${getCatLabel(t.cat)}</div>
+        <div class="tb-task-name">${t.done?'✓ ':''}<span style="${t.done?'text-decoration:line-through;opacity:.5':''}">${t.title}</span></div>
+        <div class="tb-task-sub">${t.duration?t.duration+' phút':''} · ${getCatLabel(t.cat)}</div>
         </div>
         </div>
         </div>`;
@@ -1641,7 +1642,7 @@
         } else {
         html += `<div class="time-block">
         <div class="tb-time-col"><div class="tb-hour">${hStr}</div></div>
-        <div class="tb-content ${isCur?'current-hour':''}" onclick="openAddAtHour(${h})" style="color:var(--text3);font-size:12px">${isCur?'? B�y gi?':''}</div>
+        <div class="tb-content ${isCur?'current-hour':''}" onclick="openAddAtHour(${h})" style="color:var(--text3);font-size:12px">${isCur?'⬤ Bây giờ':''}</div>
         </div>`;
         }
         });
@@ -1652,18 +1653,18 @@
         function makeTaskCard(t) {
         const div = document.createElement('div');
         div.className = `task-card cat-${t.cat}${t.done?' done':''}`;
-        const priIcon = t.pri==='high'?'??':t.pri==='med'?'??':'??';
-        const recIcon = t.rec!=='none'?'??':'';
+        const priIcon = t.pri==='high'?'🔴':t.pri==='med'?'🟡':'🟢';
+        const recIcon = t.rec!=='none'?'🔁':'';
         div.innerHTML = `
-        <div class="task-check" onclick="event.stopPropagation();toggleDone(${t.id})">${t.done?'?':''}</div>
+        <div class="task-check" onclick="event.stopPropagation();toggleDone(${t.id})">${t.done?'✓':''}</div>
         <div class="task-body">
         <div class="task-title">${t.title}</div>
         <div class="task-meta">
-        ${t.time?`<span class="task-time">? ${t.time}${t.duration?' ('+t.duration+'p)':''}</span>`:''}
+        ${t.time?`<span class="task-time">📅 ${t.time}${t.duration?' ('+t.duration+'p)':''}</span>`:''}
         <span class="task-tag ${t.cat}">${getCatLabel(t.cat)}</span>
         <span class="task-pri">${priIcon}</span>
         ${recIcon?`<span class="task-pri">${recIcon}</span>`:''}
-        ${t.deadline?`<span class="task-time">?? ${t.deadline}</span>`:''}
+        ${t.deadline?`<span class="task-time">⏰ ${t.deadline}</span>`:''}
         </div>
         ${t.note?`<div style="font-size:11px;color:var(--text3);margin-top:4px">${t.note}</div>`:''}
         </div>
@@ -1674,7 +1675,7 @@
         }
 
         function getCatLabel(cat) {
-        return {work:'?? C�ng vi?c',personal:'?? C� nh�n',health:'?? S?c kh?e',study:'?? H?c t?p',other:'? Kh�c'}[cat]||cat;
+        return {work:'💼 Công việc',personal:'🏠 Cá nhân',health:'💪 Sức khỏe',study:'📚 Học tập',other:'⭐ Khác'}[cat]||cat;
         }
 
         function toggleDone(id) {
@@ -1699,7 +1700,7 @@
         function renderMonth() {
         const y = calViewDate.getFullYear();
         const m = calViewDate.getMonth();
-        const months = ['Th�ng 1','Th�ng 2','Th�ng 3','Th�ng 4','Th�ng 5','Th�ng 6','Th�ng 7','Th�ng 8','Th�ng 9','Th�ng 10','Th�ng 11','Th�ng 12'];
+        const months = ['Tháng 1','Tháng 2','Tháng 3','Tháng 4','Tháng 5','Tháng 6','Tháng 7','Tháng 8','Tháng 9','Tháng 10','Tháng 11','Tháng 12'];
         document.getElementById('calTitle').textContent = `${months[m]}, ${y}`;
 
         const first = new Date(y,m,1).getDay();
@@ -1745,7 +1746,7 @@
         document.getElementById('cstTitle').textContent = `${parseInt(parts[2])}/${parseInt(parts[1])}/${parts[0]}`;
         const list = document.getElementById('cstList');
         if (!dayTasks.length) {
-        list.innerHTML = '<div class="empty-state" style="padding:20px"><div class="empty-icon">??</div><div class="empty-text">Kh�ng c� task n�o ng�y n�y</div></div>';
+        list.innerHTML = '<div class="empty-state" style="padding:20px"><div class="empty-icon">??</div><div class="empty-text">Không có task nào ngày này</div></div>';
         return;
         }
         list.innerHTML = '';
@@ -1762,7 +1763,7 @@
         function renderYear() {
         document.getElementById('yearTitle').textContent = yearView;
         const now = new Date();
-        const months = ['Th�ng 1','Th�ng 2','Th�ng 3','Th�ng 4','Th�ng 5','Th�ng 6','Th�ng 7','Th�ng 8','Th�ng 9','Th�ng 10','Th�ng 11','Th�ng 12'];
+        const months = ['Tháng 1','Tháng 2','Tháng 3','Tháng 4','Tháng 5','Tháng 6','Tháng 7','Tháng 8','Tháng 9','Tháng 10','Tháng 11','Tháng 12'];
         let html = '';
         for (let m=0;m<12;m++) {
         const isCurrentMonth = now.getFullYear()===yearView&&now.getMonth()===m;
@@ -1834,7 +1835,7 @@
         // Cat breakdown
         const cats = ['work','personal','health','study','other'];
         const catColors = {work:'var(--accent)',personal:'var(--green)',health:'var(--red)',study:'var(--purple)',other:'var(--yellow)'};
-        const catLabels = {work:'C�ng vi?c',personal:'C� nh�n',health:'S?c kh?e',study:'H?c t?p',other:'Kh�c'};
+        const catLabels = {work:'Công việc',personal:'Cá nhân',health:'Sức khỏe',study:'Học tập',other:'Khác'};
         const maxCat = Math.max(...cats.map(c=>tasks.filter(t=>t.cat===c).length),1);
         let cbHtml = '';
         cats.forEach(c=>{
@@ -1916,7 +1917,7 @@
         if (todayT.length) {
         focusTaskEl.textContent = todayT[0].title;
         } else {
-        focusTaskEl.textContent = 'Kh�ng c� task � ch?n t? danh s�ch';
+        focusTaskEl.textContent = 'Không có task — chọn từ danh sách';
         }
         document.getElementById('ovFocus').classList.add('open');
         updateFocusDisplay();
@@ -1936,18 +1937,18 @@
         if (focusRunning) {
         clearInterval(focusInterval);
         focusRunning = false;
-        document.getElementById('focusStartBtn').textContent = '? Ti?p t?c';
+        document.getElementById('focusStartBtn').textContent = '▶ Tiếp tục';
         } else {
         focusRunning = true;
-        document.getElementById('focusStartBtn').textContent = '? D?ng';
+        document.getElementById('focusStartBtn').textContent = '⏸ Dừng';
         focusInterval = setInterval(()=>{
         focusLeft--;
         updateFocusDisplay();
         if (focusLeft<=0) {
         clearInterval(focusInterval);
         focusRunning = false;
-        document.getElementById('focusStartBtn').textContent = '? B?t �?u';
-        document.getElementById('focusTimeDisplay').textContent = '??';
+        document.getElementById('focusStartBtn').textContent = '▶ Bắt đầu';
+        document.getElementById('focusTimeDisplay').textContent = '⏰';
         }
         },1000);
         }
@@ -1957,7 +1958,7 @@
         clearInterval(focusInterval);
         focusRunning = false;
         focusLeft = focusTotal;
-        document.getElementById('focusStartBtn').textContent = '? B?t �?u';
+        document.getElementById('focusStartBtn').textContent = '▶ Bắt đầu';
         updateFocusDisplay();
         }
 
